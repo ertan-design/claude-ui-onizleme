@@ -1,0 +1,43 @@
+{
+  "domain": "ekur.events",
+  "topic": "Topluluk",
+  "title": "Bir araya gelmenin sahnesi",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\ekur.events",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://ekur.events/",
+  "source_sha256": "7c0b809e65be1c3a49bf91a31631b49bbbbde51670ed97d8a99e98d8a285540e",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "Codekafa",
+      "group": "selin",
+      "path": "C:\\codekafa\\selin\\ekur.events",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        ".git",
+        "vercel.json",
+        "index.html"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "bc1fb7230127ab82918e86717098d5c3420d9553bcce5f397ef88f53f7a63419",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": false
+}

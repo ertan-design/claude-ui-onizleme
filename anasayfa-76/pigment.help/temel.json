@@ -1,0 +1,63 @@
+{
+  "domain": "pigment.help",
+  "topic": "Tasarım",
+  "title": "Kontrastı görünür kıl",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\pigment.help",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "Önceki ana sayfa",
+      "url": "https://pigment.help/toiji-onceki.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://pigment.help/",
+  "source_sha256": "f27d9be68e1c9668add5dd6f90152b0f3b4fb75e14196fa290bd382391e4181d",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "ToiJi",
+      "group": "pigment",
+      "path": "C:\\ToiJi\\pigment\\pigment.help",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "vercel.json",
+        "index.html"
+      ]
+    },
+    {
+      "root": "BASE RYTE",
+      "group": "20261201_CODEX_TOIJI_HACIM_8C5F",
+      "path": "C:\\BASE\\ryte\\20261201_CODEX_TOIJI_HACIM_8C5F",
+      "kind": "Yayın makbuzu",
+      "hints": []
+    },
+    {
+      "root": "BASE RYTE",
+      "group": "20261201_CODEX_TOIJI_KESFET_72D9",
+      "path": "C:\\BASE\\ryte\\20261201_CODEX_TOIJI_KESFET_72D9",
+      "kind": "Yayın makbuzu",
+      "hints": []
+    }
+  ],
+  "file_sha256": {
+    "index.html": "a8e99ea93c10181eaddefb409a06b151628793363d53379477187f14f59866a4",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": false
+}

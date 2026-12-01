@@ -1,0 +1,56 @@
+{
+  "domain": "atasehir.info",
+  "topic": "Kent",
+  "title": "Ataşehir’e yakından bak",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\atasehir.info",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "02 Sanat Blokta sergi, sahilde sahne. hazır",
+      "url": "https://atasehir.info/sanat.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "01 Moda Yeni taşınan ilk olarak buna dokunur. hazır",
+      "url": "https://atasehir.info/moda.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://atasehir.info/",
+  "source_sha256": "93c3110be4ff8c224bddbd6d6336bf6f201a4f9262ab84a363ecb67a8e38785e",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "YaNKI",
+      "group": "AtAsehir",
+      "path": "C:\\YaNKI\\AtAsehir\\atasehir.info",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        ".git",
+        "vercel.json",
+        "index.html"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "948184152d674a28675b50c7b1197194f1e803d3d222a572371deb390a0f387c",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": false
+}

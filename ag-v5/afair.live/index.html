@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AFAIR Live · İlk provayı kumaştan başlat.</title><meta name="description" content="Dila’nın evde ölçü fikrinden podyum provasına uzanan taslak.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="atolye" data-domain="afair.live">
+  <header><p>AFAIR Live <span>· Atölye</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>İlk provayı kumaştan başlat.</h1><p class="description">Dila’nın evde ölçü fikrinden podyum provasına uzanan taslak.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Evde ölçü · ziyaret isteği taslağı</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="ziyaret isteği taslağı" aria-pressed="false">Evde ölçü</button><button type="button" data-action="gün ışığında numune" aria-pressed="false">Renk</button><button type="button" data-action="sahne sırası" aria-pressed="false">Prova</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Evde ölçü</b></p>
+      <p id="choice-next">ziyaret isteği taslağı</p></div>
+      <noscript><ul><li><b>Evde ölçü</b> · ziyaret isteği taslağı</li><li><b>Renk</b> · gün ışığında numune</li><li><b>Prova</b> · sahne sırası</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://www.afair.live/">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

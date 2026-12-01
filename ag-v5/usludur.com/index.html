@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Usludur · Tek bir işi sessizce ilerlet.</title><meta name="description" content="Bir ayrıntıyı seç, onu tamamla ve sonraki işe kanıt bırak.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="sistem" data-domain="usludur.com">
+  <header><p>Usludur <span>· İş ve teknoloji</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Tek bir işi sessizce ilerlet.</h1><p class="description">Bir ayrıntıyı seç, onu tamamla ve sonraki işe kanıt bırak.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Seç · küçük ve açık kapsam</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="küçük ve açık kapsam" aria-pressed="false">Seç</button><button type="button" data-action="kullanılabilir çıktı" aria-pressed="false">Bitir</button><button type="button" data-action="dosya ve kısa ölçüm" aria-pressed="false">Bırak</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Seç</b></p>
+      <p id="choice-next">küçük ve açık kapsam</p></div>
+      <noscript><ul><li><b>Seç</b> · küçük ve açık kapsam</li><li><b>Bitir</b> · kullanılabilir çıktı</li><li><b>Bırak</b> · dosya ve kısa ölçüm</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://usludur.com/zirve/">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

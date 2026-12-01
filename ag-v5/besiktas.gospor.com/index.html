@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beşiktaş · GoSpor · Oyunu bir hücum üzerinden çöz.</title><meta name="description" content="Maç anlatımı için topa sahip olma, hücum ve geri dönüşü karşılaştır.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="saha" data-domain="besiktas.gospor.com">
+  <header><p>Beşiktaş · GoSpor <span>· Spor</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Oyunu bir hücum üzerinden çöz.</h1><p class="description">Maç anlatımı için topa sahip olma, hücum ve geri dönüşü karşılaştır.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Kurulum · pas başlangıcı</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="pas başlangıcı" aria-pressed="false">Kurulum</button><button type="button" data-action="son bölge kararı" aria-pressed="false">Hücum</button><button type="button" data-action="top kaybı sonrası" aria-pressed="false">Dönüş</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Kurulum</b></p>
+      <p id="choice-next">pas başlangıcı</p></div>
+      <noscript><ul><li><b>Kurulum</b> · pas başlangıcı</li><li><b>Hücum</b> · son bölge kararı</li><li><b>Dönüş</b> · top kaybı sonrası</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://besiktas.gospor.com/zirve/">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

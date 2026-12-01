@@ -1,0 +1,43 @@
+{
+  "domain": "modernatasehir.com",
+  "topic": "Kent",
+  "title": "Modern Ataşehir",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\modernatasehir.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [],
+  "source_status": null,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://modernatasehir.com/",
+  "source_sha256": null,
+  "source_error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+  "existing_locations": [
+    {
+      "root": "YaNKI",
+      "group": "AtAsehir",
+      "path": "C:\\YaNKI\\AtAsehir\\modernatasehir.com",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "vercel.json",
+        "index.html",
+        "canli-site/index.html"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "7b4b3517af5bd922a3176865c6155a5ccd35d766773674596879f3d0bfa46c0e",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}

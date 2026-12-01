@@ -1,0 +1,133 @@
+{
+  "domain": "toiji.com",
+  "topic": "Üretim",
+  "title": "Fikirden kanıta, birlikte",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\toiji.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "Sahne",
+      "url": "https://toiji.com/zirve/sahne.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Oyun",
+      "url": "https://toiji.com/zirve/oyun.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Kullanıcı deneyimi /ux/",
+      "url": "https://toiji.com/ux/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "toiji.com",
+      "url": "https://toiji.com/zirve/index.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Akış",
+      "url": "https://toiji.com/zirve/akis.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Pencere",
+      "url": "https://toiji.com/zirve/pencere.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AR",
+      "url": "https://toiji.com/zirve/ar.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Arayüz tasarımı",
+      "url": "https://toiji.com/ui/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Marka dili /marka/",
+      "url": "https://toiji.com/marka/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "İçerik ve anlatım /icerik/",
+      "url": "https://toiji.com/icerik/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Bilgi mimarisi /yapi/",
+      "url": "https://toiji.com/yapi/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Erişilebilirlik /erisim/",
+      "url": "https://toiji.com/erisim/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Etkileşim davranışları /etkilesim/",
+      "url": "https://toiji.com/etkilesim/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Test ve kanıt /dogrulama/",
+      "url": "https://toiji.com/dogrulama/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://toiji.com/zirve/",
+  "source_sha256": "89b00c1988f31c32e3cadc953d5d1c41dcbf632760e16e22b3cecee0be562140",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "Codekafa",
+      "group": "AIOS",
+      "path": "C:\\codekafa\\AIOS\\10_SITELER\\toiji.com",
+      "kind": "AIOS aynası",
+      "hints": []
+    },
+    {
+      "root": "Codekafa",
+      "group": "tabut",
+      "path": "C:\\codekafa\\tabut\\toiji.com",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "canli-site/index.html"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "de7ba4fc64f00efc840ceddb37c6c39d9bfdf3a3f2e289b8f52f724b68a01878",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pazar Live · Bir ürünü vitrinden karara taşı.</title><meta name="description" content="Ürün sunumu, erişim yolu ve takip ölçümünden oluşan bir taslak.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="sistem" data-domain="pazar.live">
+  <header><p>Pazar Live <span>· İş ve teknoloji</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Bir ürünü vitrinden karara taşı.</h1><p class="description">Ürün sunumu, erişim yolu ve takip ölçümünden oluşan bir taslak.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Vitrin · ürün ve bağlam</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="ürün ve bağlam" aria-pressed="false">Vitrin</button><button type="button" data-action="giriş ve dönüş" aria-pressed="false">Erişim</button><button type="button" data-action="gözlem ve sonraki adım" aria-pressed="false">Kayıt</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Vitrin</b></p>
+      <p id="choice-next">ürün ve bağlam</p></div>
+      <noscript><ul><li><b>Vitrin</b> · ürün ve bağlam</li><li><b>Erişim</b> · giriş ve dönüş</li><li><b>Kayıt</b> · gözlem ve sonraki adım</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://www.pazar.live/zirve/">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

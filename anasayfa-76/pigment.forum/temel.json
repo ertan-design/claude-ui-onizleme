@@ -1,0 +1,70 @@
+{
+  "domain": "pigment.forum",
+  "topic": "Tasarım",
+  "title": "Işığın sakladığı renk",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\pigment.forum",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "Önceki ana sayfa",
+      "url": "https://pigment.forum/toiji-onceki.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://pigment.forum/",
+  "source_sha256": "0d29c2fde4a04e6d99f0c0c05445d26aa88489a38a53eb2f834ba4d050defac2",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "ToiJi",
+      "group": "AIOS",
+      "path": "C:\\ToiJi\\AIOS\\10_SITELER\\pigment.forum",
+      "kind": "AIOS aynası",
+      "hints": []
+    },
+    {
+      "root": "ToiJi",
+      "group": "pigment",
+      "path": "C:\\ToiJi\\pigment\\pigment.forum",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "vercel.json",
+        "index.html"
+      ]
+    },
+    {
+      "root": "BASE RYTE",
+      "group": "20261201_CODEX_TOIJI_HACIM_8C5F",
+      "path": "C:\\BASE\\ryte\\20261201_CODEX_TOIJI_HACIM_8C5F",
+      "kind": "Yayın makbuzu",
+      "hints": []
+    },
+    {
+      "root": "BASE RYTE",
+      "group": "20261201_CODEX_TOIJI_KESFET_72D9",
+      "path": "C:\\BASE\\ryte\\20261201_CODEX_TOIJI_KESFET_72D9",
+      "kind": "Yayın makbuzu",
+      "hints": []
+    }
+  ],
+  "file_sha256": {
+    "index.html": "d8f84fdd55ddd096126890d42c612cd6b5c682706c4377188f532a780ad2e65f",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": false
+}

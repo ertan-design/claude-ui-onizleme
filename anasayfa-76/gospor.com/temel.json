@@ -1,0 +1,73 @@
+{
+  "domain": "gospor.com",
+  "topic": "Saha",
+  "title": "Oyunun bütün çizgileri",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\gospor.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "şifren yok mu? gospor nedir →",
+      "url": "https://www.gospor.com/nedir",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "🦅 gospor",
+      "url": "https://www.gospor.com/show",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "🜂 Stüdyo",
+      "url": "https://www.gospor.com/studio",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Metasfer",
+      "url": "https://www.gospor.com/classic",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "PRIZMA · Tek Çizgi Taktik Saha",
+      "url": "https://www.gospor.com/prizma-saha/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://www.gospor.com/",
+  "source_sha256": "f6ccf92aa58f750f1c616aaebcd536ca00658a9f52e677e8fcfcb1c2b7cb860b",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "YaNKI",
+      "group": "iji",
+      "path": "C:\\YaNKI\\iji\\gospor.com",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        ".git",
+        "web/index.html"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "19207d5be00beea75041960a0fd29c8b8d00d1837bc6a19d31ed21e7c4e7749c",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}

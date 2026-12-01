@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ToiJi · Dört üretim hattı, tek proje girişi.</title><meta name="description" content="Baskı, tekstil, şehir mobilyası ve mekân tasarımı için ortak iş taslağı.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="sistem" data-domain="toiji.com">
+  <header><p>ToiJi <span>· İş ve teknoloji</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Dört üretim hattı, tek proje girişi.</h1><p class="description">Baskı, tekstil, şehir mobilyası ve mekân tasarımı için ortak iş taslağı.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Fikir · kullanım ve aile</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="kullanım ve aile" aria-pressed="false">Fikir</button><button type="button" data-action="alan ve malzeme" aria-pressed="false">Üretim</button><button type="button" data-action="numune ve sonraki test" aria-pressed="false">Kanıt</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Fikir</b></p>
+      <p id="choice-next">kullanım ve aile</p></div>
+      <noscript><ul><li><b>Fikir</b> · kullanım ve aile</li><li><b>Üretim</b> · alan ve malzeme</li><li><b>Kanıt</b> · numune ve sonraki test</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://toiji.com/zirve/">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

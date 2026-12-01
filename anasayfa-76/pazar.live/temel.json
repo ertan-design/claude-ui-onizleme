@@ -1,0 +1,103 @@
+{
+  "domain": "pazar.live",
+  "topic": "Topluluk",
+  "title": "Üretimin buluşma yeri",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\pazar.live",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "Sahne",
+      "url": "https://www.pazar.live/zirve/sahne.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Oyun",
+      "url": "https://www.pazar.live/zirve/oyun.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "pazar.live",
+      "url": "https://www.pazar.live/zirve/index.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Akış",
+      "url": "https://www.pazar.live/zirve/akis.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Pencere",
+      "url": "https://www.pazar.live/zirve/pencere.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AR",
+      "url": "https://www.pazar.live/zirve/ar.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Pazar",
+      "url": "https://www.pazar.live/pazar.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Canlı Hasat Tezgâhı /prizma-vitrin/",
+      "url": "https://www.pazar.live/prizma-vitrin/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Vitrin 360° /vitrin-360/",
+      "url": "https://www.pazar.live/vitrin-360/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://www.pazar.live/zirve/",
+  "source_sha256": "bcab5b1693f9092c484909d29d4a0fd5403d83331bb30a957ba4617f318f5e46",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "Codekafa",
+      "group": "1903",
+      "path": "C:\\codekafa\\1903\\pazar.live",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "canli-site/index.html"
+      ]
+    },
+    {
+      "root": "Codekafa",
+      "group": "AIOS",
+      "path": "C:\\codekafa\\AIOS\\10_SITELER\\pazar.live",
+      "kind": "AIOS aynası",
+      "hints": []
+    }
+  ],
+  "file_sha256": {
+    "index.html": "2fa2d7f34c84593b7d84b15b506e29aec9a7447239af68217dbf370ec4c7d7ab",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": false
+}

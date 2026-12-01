@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ataşehir Rehberi · Mahalleye ne için çıkıyorsun?</title><meta name="description" content="Ataşehir’de yaşam, ziyaret ve ulaşım kararları için bir giriş.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="sehir" data-domain="atasehir.info">
+  <header><p>Ataşehir Rehberi <span>· Şehir rotası</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Mahalleye ne için çıkıyorsun?</h1><p class="description">Ataşehir’de yaşam, ziyaret ve ulaşım kararları için bir giriş.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Günlük yaşam · yürüme ve alışveriş</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="yürüme ve alışveriş" aria-pressed="false">Günlük yaşam</button><button type="button" data-action="buluşma noktası" aria-pressed="false">Ziyaret</button><button type="button" data-action="erişim ve süre" aria-pressed="false">Ulaşım</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Günlük yaşam</b></p>
+      <p id="choice-next">yürüme ve alışveriş</p></div>
+      <noscript><ul><li><b>Günlük yaşam</b> · yürüme ve alışveriş</li><li><b>Ziyaret</b> · buluşma noktası</li><li><b>Ulaşım</b> · erişim ve süre</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://atasehir.info/">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

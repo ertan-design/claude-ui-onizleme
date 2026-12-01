@@ -1,0 +1,201 @@
+{
+  "domain": "afair.live",
+  "topic": "Tasarım",
+  "title": "Kumaşın hareketini keşfet",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\afair.live",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "1903 Birleşik 56-Modül Sergisi",
+      "url": "https://www.afair.live/final/birlesik-56-sahne/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "68-Dil Uluslararası Kulis & Basın Final NYFW, Paris, Milano ve Bakü yayınları için 68-dil simultane ",
+      "url": "https://www.afair.live/final-dila-68dil-kulis/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "8B İpek · 8B Ses · 3-Kule Uçuş →",
+      "url": "https://www.afair.live/final/atolye-8d-ses-ucus/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Korunan 1.903 GPT Ana Sahne →",
+      "url": "https://www.afair.live/birlesik",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AFAIR LIVE · Deneyimler",
+      "url": "https://www.afair.live/deneyimler/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AFFFAIR LIVE · Canlı Defile Rejisi & İki-Mezura Evde Terzi",
+      "url": "https://www.afair.live/prizma/atolye/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Selinahbap × AFAIR Sahnesi",
+      "url": "https://www.afair.live/sahne/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AFAIR Live — Deneyimler",
+      "url": "https://www.afair.live/sayfalar/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Her kapı bir sahne. · AFAIR Live",
+      "url": "https://www.afair.live/teknik-sergi/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "afair.live · AFAIR Live · Defile, Prova & Sahne Kapsülleri Atlası",
+      "url": "https://www.afair.live/tum-linkler/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Dila × AFAIR · Film denemeleri",
+      "url": "https://www.afair.live/dila-video/galeriden-atolyeye/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Dila • Hareketli Atölye",
+      "url": "https://www.afair.live/dila-video/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "selinahbap × afair.live · Sahne",
+      "url": "https://www.afair.live/podyum-sahne/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "444.050 kapı. Her piksel bir kapı adresi. · AFAIR Live",
+      "url": "https://www.afair.live/podyum-sahne/kapi/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Kapılar · selinahbap × afair.live",
+      "url": "https://www.afair.live/kapi-sahnesi.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Paket atölyesi →",
+      "url": "https://www.afair.live/ozellikler/paket-atolyesi/index.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "50.000 slotlu sahne →",
+      "url": "https://www.afair.live/sahne-slot/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Fikirden sahneye →",
+      "url": "https://www.afair.live/terazi",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Dört deneyim, bir tasarım →",
+      "url": "https://www.afair.live/final-terazi/dort-deneyim/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Ölçüm Aletleri Kataloğu",
+      "url": "https://www.afair.live/terazi-katalog.html",
+      "category": "Koleksiyon",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Defile programını hazırla →",
+      "url": "https://www.afair.live/ozellikler/koleksiyon-yayini/",
+      "category": "Koleksiyon",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Kulis & Mezura →",
+      "url": "https://www.afair.live/rufat-kulis.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Başka İstanbul Yok · Kartela",
+      "url": "https://www.afair.live/kartela/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "444.050 Kapılar Arayüzü",
+      "url": "https://www.afair.live/final/kapilar-444050/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://www.afair.live/",
+  "source_sha256": "258caec2c85448cd72de3b8b122ebfb7c27aa98b6390c70a687990582ef371d3",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "YaNKI",
+      "group": "AIOS",
+      "path": "C:\\YaNKI\\AIOS\\10_SITELER\\afair.live",
+      "kind": "AIOS aynası",
+      "hints": []
+    },
+    {
+      "root": "YaNKI",
+      "group": "AtAsehir",
+      "path": "C:\\YaNKI\\AtAsehir\\afair.live",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "vercel.json",
+        "index.html"
+      ]
+    },
+    {
+      "root": "BASE RYTE",
+      "group": "goruntuleme_atlasi",
+      "path": "C:\\BASE\\ryte\\goruntuleme_atlasi\\afair.live",
+      "kind": "Teslim klasörü",
+      "hints": []
+    }
+  ],
+  "file_sha256": {
+    "index.html": "de268b7eed871efae1f0417d6776348a069c3fc421b8c3d7ad2150555d75e91a",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": false
+}

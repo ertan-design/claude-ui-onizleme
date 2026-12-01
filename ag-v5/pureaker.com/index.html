@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pureaker · Paneli mekânda dene.</title><meta name="description" content="Panel yerleşiminde ölçü, yüzey ve kullanım kararlarını ayır.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="atolye" data-domain="pureaker.com">
+  <header><p>Pureaker <span>· Atölye</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Paneli mekânda dene.</h1><p class="description">Panel yerleşiminde ölçü, yüzey ve kullanım kararlarını ayır.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Ölçü · duvar ve boşluk</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="duvar ve boşluk" aria-pressed="false">Ölçü</button><button type="button" data-action="malzeme ve renk" aria-pressed="false">Yüzey</button><button type="button" data-action="görüş ve geçiş" aria-pressed="false">Yerleştirme</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Ölçü</b></p>
+      <p id="choice-next">duvar ve boşluk</p></div>
+      <noscript><ul><li><b>Ölçü</b> · duvar ve boşluk</li><li><b>Yüzey</b> · malzeme ve renk</li><li><b>Yerleştirme</b> · görüş ve geçiş</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://www.pureaker.com/3d/cikti_ornek/forms/pureaker_panel.html?id=2015213">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

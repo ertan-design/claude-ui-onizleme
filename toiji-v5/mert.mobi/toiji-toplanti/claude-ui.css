@@ -1,0 +1,109 @@
+/* otomatik: Codex px -> rem (48px=1rem), olcek_uret.py */
+@media(min-width:3600px){.hero h1{font-size:3.229rem}}
+@media(min-width:3600px){.output strong{font-size:2.292rem}}
+.hero h1{font-size:clamp(1.5rem,4.6vw,4rem)}
+.work h2{font-size:clamp(1.5rem,3vw,2.667rem)}
+.example h3{font-size:1.5rem}
+.overline,.hint,.example p,.control,.preview figcaption,.nav button{font-size:1rem}
+.output strong{font-size:clamp(1.5rem,3vw,2.292rem)}
+.control input[type=range]{min-height:max(44px,1.5rem)}
+button,.btn,.nav button{min-height:max(44px,2rem)}
+.skip-link{padding:0.5rem}
+@media(max-width:555px){.hero h1{font-size:1.5rem}}
+@media(max-width:555px){.hero p.desc,.nav button{font-size:1rem}}
+@media(max-width:555px){.preview figcaption{padding:0.5rem}}
+@media(max-width:555px){.bar{padding:0.5rem 0}}
+@media(max-width:555px){.brand{font-size:1rem}}
+.opening-metric dt,.scenario-values dt{font-size:1rem}
+.comparison h3{font-size:clamp(1.5rem,3vw,2.667rem)}
+#site-domain{font-size:1rem}
+.hero{padding:clamp(0.6667rem, 3vw, 3.333rem) 0 clamp(0.875rem, 3vw, 2.917rem);gap:clamp(0.5833rem, 3vw, 3.125rem)}
+.hero p.desc{font-size:1rem}
+.target{padding:clamp(0.4583rem, 1.8vw, 1.792rem)}
+.target h2{font-size:clamp(1.5rem, 2.55vw, 2.542rem)}
+.target-output output{font-size:clamp(1.5rem, 2.5vw, 2.25rem)}
+.target-output p{font-size:1rem}
+@media (max-width: 680px){.hero h1{font-size:1.5rem}}
+@media (max-width: 680px){.bar nav button{font-size:1rem}}
+@media (min-width: 3350px){.hero h1{font-size:clamp(2.708rem, 3.3vw, 3.708rem)}}
+@media (min-width: 3350px){.target h2{font-size:clamp(1.583rem, 2.05vw, 2.25rem)}}
+/* CLAUDE · ToiJi UI/UX katmani (Codex temeline eklenir; temel dosyalari degistirmez) */
+.c-gec{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--dark);color:#fff;padding:.7em 1em;border-radius:.5em;font-weight:700}
+.c-gec:focus{left:12px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:.35em}
+.preview{position:relative;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;will-change:transform}
+.preview.c-egik{box-shadow:0 30px 70px -30px color-mix(in srgb,var(--dark) 80%,transparent)}
+.preview canvas#scene{outline:none}
+.preview canvas#scene:focus-visible{box-shadow:inset 0 0 0 3px var(--light)}
+.c-ortu{position:absolute;inset:0;width:100%;height:clamp(320px,39vw,650px);pointer-events:none}
+.preview figcaption{position:relative;z-index:2;flex-wrap:wrap}
+.c-dur{appearance:none;border:1px solid #ffffff40;background:#0005;color:#fff;border-radius:999px;padding:.35em .8em;font:inherit;font-size:.85em;font-weight:650;cursor:pointer;min-height:36px}
+.c-dur[aria-pressed=true]{background:#fff;color:var(--dark)}
+.c-ipucu{flex-basis:100%;margin:.2em 0 0;opacity:.8;font-size:.82em}
+.hero>div:first-child>*{animation:c-gir .7s cubic-bezier(.2,.8,.2,1) both}
+.hero>div:first-child>*:nth-child(2){animation-delay:.06s}.hero>div:first-child>*:nth-child(3){animation-delay:.12s}.hero>div:first-child>*:nth-child(4){animation-delay:.18s}
+.preview{animation:c-gir .9s .1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes c-gir{from{transform:translateY(18px)}to{transform:none}}
+/* kontroller */
+.control{display:block;padding:.55em 0}
+.control input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;cursor:pointer;--c-dolu:50%}
+.control input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:99px;background:linear-gradient(90deg,var(--accent) var(--c-dolu),color-mix(in srgb,var(--stroke) 80%,transparent) var(--c-dolu))}
+.control input[type=range]::-moz-range-track{height:8px;border-radius:99px;background:color-mix(in srgb,var(--stroke) 80%,transparent)}
+.control input[type=range]::-moz-range-progress{height:8px;border-radius:99px;background:var(--accent)}
+.control input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-8px;border-radius:50%;background:var(--panel);border:3px solid var(--accent);box-shadow:0 2px 10px #0003;transition:transform .15s}
+.control input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--panel);border:3px solid var(--accent)}
+.control input[type=range]:active::-webkit-slider-thumb{transform:scale(1.18)}
+.control select{width:100%;min-height:44px;padding:.5em .7em;border-radius:.45em;border:1px solid var(--stroke);background:var(--panel);color:var(--ink)}
+.control output{font-variant-numeric:tabular-nums;font-weight:700;color:var(--accent)}
+.nav button{min-height:40px}
+.btn{min-height:44px;display:inline-flex;align-items:center;transition:transform .15s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px -8px var(--accent)}
+/* sonuc vurgusu */
+#result{display:inline-block;font-variant-numeric:tabular-nums;transition:color .3s}
+.output.c-vurgu #result{animation:c-nabiz .55s cubic-bezier(.2,.8,.2,1)}
+.output.c-vurgu{animation:c-parla .9s ease-out}
+@keyframes c-nabiz{0%{transform:scale(1)}35%{transform:scale(1.08);color:var(--accent)}100%{transform:scale(1)}}
+@keyframes c-parla{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 45%,transparent)}100%{box-shadow:0 0 0 16px transparent}}
+.output{border-radius:.6em;transition:background .3s}
+.example{transition:transform .2s,box-shadow .2s}
+.example:hover{transform:translateY(-2px);box-shadow:0 10px 28px -16px var(--dark)}
+/* telefon: sonuc altta sabit */
+@media (max-width:760px){
+ .hero{grid-template-columns:1fr}
+ .workarea .output{position:sticky;bottom:0;z-index:5;background:color-mix(in srgb,var(--panel) 94%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:.8em;border-top:1px solid var(--stroke);margin:0 -4vw;padding-left:4vw;padding-right:4vw}
+}
+@media (prefers-reduced-motion:reduce){
+ body:not(.c-hareket) *,body:not(.c-hareket) *::before,body:not(.c-hareket) *::after{animation:none!important;transition:none!important}
+ body:not(.c-hareket) .c-ortu{display:none}
+}
+/* ---- fabrika-v4: foundation.css 48 px (5120x1440) olculerini akiskan yap; 5120'de birebir korunur ---- */
+html{font-size:clamp(16px,.75vw + 10px,48px)}
+body{font-size:1rem}
+.hero h1{font-size:clamp(2.2rem,4.6vw,4rem)}
+.work h2{font-size:clamp(1.5rem,3vw,2.67rem)}
+.example h3{font-size:1.5rem}
+.overline,.hint,.example p,.control,.preview figcaption,.nav button{font-size:1rem}
+.overline{font-size:.82rem}.hint,.preview figcaption{font-size:.9rem}
+.output strong{font-size:clamp(1.5rem,3vw,2.3rem)}
+.control input[type=range]{min-height:max(44px,1.5rem)}
+button,.btn,.nav button{min-height:max(44px,2rem)}
+.skip-link{padding:.5rem .7rem;left:.5rem}.skip-link:focus{top:.5rem}
+:focus-visible{outline-width:max(3px,.125rem);outline-offset:max(2px,.125rem)}
+@media(max-width:555px){.hero h1{font-size:clamp(2rem,9vw,2.6rem)}.hero p.desc,.nav button{font-size:1rem}}
+/* dokunma hedefleri >= 44 px */
+.brand,.preview figcaption a,footer a,.c-dur{display:inline-flex;align-items:center;min-height:44px}
+footer{display:flex;flex-wrap:wrap;gap:.3rem 1rem;align-items:center}
+.site-links a,.c-gec{display:inline-flex;align-items:center;min-height:44px}
+/* ---- sunum-v5: sunum.css 48 px kurallarinin akiskan karsiliklari ---- */
+#site-domain{font-size:1rem}
+.hero p.desc{font-size:1rem}
+.preview canvas{height:clamp(240px,27vw,16.25rem)}
+.target{padding:clamp(.9rem,1.8vw,1.8rem)}
+.target h2{font-size:clamp(1.5rem,2.55vw,2.54rem)}
+.target-output output{font-size:clamp(1.5rem,2.5vw,2.25rem)}
+.target-output p{font-size:1rem}
+.bar nav button{font-size:1rem}
+.hero h1{font-size:clamp(2.2rem,3.3vw,3.7rem)}
+@media(max-width:680px){.hero h1{font-size:clamp(2rem,9vw,2.6rem)}.bar nav button{font-size:1rem}}
+.target input{min-height:44px}
+.skip-link{display:inline-flex;align-items:center;min-height:44px}

@@ -1,0 +1,85 @@
+{
+  "domain": "macrotein.com",
+  "topic": "Üretim",
+  "title": "Macrotein",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\macrotein.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "Scene",
+      "url": "https://macrotein.com/zirve/sahne.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Game",
+      "url": "https://macrotein.com/zirve/oyun.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Macrotein",
+      "url": "https://macrotein.com/zirve/index.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Flow",
+      "url": "https://macrotein.com/zirve/akis.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Window",
+      "url": "https://macrotein.com/zirve/pencere.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AR",
+      "url": "https://macrotein.com/zirve/ar.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://macrotein.com/zirve/",
+  "source_sha256": "ecebe47d21b8471474559bc535ca255ec74d4ad259034921d51e94dcc8ed223e",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "Codekafa",
+      "group": "AIOS",
+      "path": "C:\\codekafa\\AIOS\\10_SITELER\\macrotein.com",
+      "kind": "AIOS aynası",
+      "hints": []
+    },
+    {
+      "root": "Codekafa",
+      "group": "selin",
+      "path": "C:\\codekafa\\selin\\macrotein.com",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "canli-site/index.html"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "37703f6cd6ab075c722a0c76cfa01fe091daae61460716c221a98bcee480f432",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RYTE Click · Bir tıklamayı iş başlangıcına bağla.</title><meta name="description" content="Giriş, görev sahibi ve teslim kaydı arasında sağlam bir yol tasarla.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="sistem" data-domain="ryte.click">
+  <header><p>RYTE Click <span>· İş ve teknoloji</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Bir tıklamayı iş başlangıcına bağla.</h1><p class="description">Giriş, görev sahibi ve teslim kaydı arasında sağlam bir yol tasarla.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Giriş · kısa iş tanımı</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="kısa iş tanımı" aria-pressed="false">Giriş</button><button type="button" data-action="sorumlu ve sınır" aria-pressed="false">Görev</button><button type="button" data-action="dosya ve kanıt" aria-pressed="false">Teslim</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Giriş</b></p>
+      <p id="choice-next">kısa iş tanımı</p></div>
+      <noscript><ul><li><b>Giriş</b> · kısa iş tanımı</li><li><b>Görev</b> · sorumlu ve sınır</li><li><b>Teslim</b> · dosya ve kanıt</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

@@ -1,0 +1,118 @@
+{
+  "domain": "ggmes.com",
+  "topic": "Topluluk",
+  "title": "Birlikte düşün, birlikte üret",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\ggmes.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "gerçekler",
+      "url": "https://www.ggmes.com/bulut/gercekler.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "sıçrama adayları",
+      "url": "https://www.ggmes.com/bulut/sicrama.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "GÖZ",
+      "url": "https://www.ggmes.com/bulut/goz.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "ODA",
+      "url": "https://www.ggmes.com/gpt/oda.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Kumaş",
+      "url": "https://www.ggmes.com/kumas.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Jakar",
+      "url": "https://www.ggmes.com/gpt/jakar.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "GPT başlangıcı ↗",
+      "url": "https://www.ggmes.com/gpt/oda-gpt.md",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Ortak kanıt · #2160 kaydı, üç görünüm ve ölçümler ↗",
+      "url": "https://www.ggmes.com/bulut/ortak-kanit/index.html",
+      "category": "Bilgi",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "ggmes.com/protokol",
+      "url": "https://ggmes.com/protokol",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "ggmes.com/delta",
+      "url": "https://ggmes.com/delta",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "bak",
+      "url": "https://www.ggmes.com/bak.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "/protokol",
+      "url": "https://www.ggmes.com/protokol",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "/ggmes_1d.md",
+      "url": "https://www.ggmes.com/ggmes_1d.md",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://www.ggmes.com/",
+  "source_sha256": "a568cd9bb52befd0d34de7f9314de7ebcdb2003d05d27a32a34fa8cf036157e6",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "YaNKI",
+      "group": "iji",
+      "path": "C:\\YaNKI\\iji\\ggmes.com",
+      "kind": "Çalışma klasörü",
+      "hints": []
+    }
+  ],
+  "file_sha256": {
+    "index.html": "4c053449301399ed8aa27223074e667d81bfcd6f30223c8f392ed3192757f0a6",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}

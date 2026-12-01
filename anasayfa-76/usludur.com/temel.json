@@ -1,0 +1,91 @@
+{
+  "domain": "usludur.com",
+  "topic": "Topluluk",
+  "title": "Sakin bir çalışma alanı",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\usludur.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "Sahne",
+      "url": "https://usludur.com/zirve/sahne.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Oyun",
+      "url": "https://usludur.com/zirve/oyun.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "usludur",
+      "url": "https://usludur.com/zirve/index.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Akış",
+      "url": "https://usludur.com/zirve/akis.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Pencere",
+      "url": "https://usludur.com/zirve/pencere.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AR",
+      "url": "https://usludur.com/zirve/ar.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Nöbet 1 · BUL",
+      "url": "https://usludur.com/nobet",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://usludur.com/zirve/",
+  "source_sha256": "638771e582111667ceb889544dc857f4939bb36202cc990d4aef414bfb607aa7",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "Codekafa",
+      "group": "AIOS",
+      "path": "C:\\codekafa\\AIOS\\10_SITELER\\usludur.com",
+      "kind": "AIOS aynası",
+      "hints": []
+    },
+    {
+      "root": "Codekafa",
+      "group": "tabut",
+      "path": "C:\\codekafa\\tabut\\usludur.com",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "canli-site/index.html"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "1ab18cb92e004bb9c7a53bb86d3fc5a8d8147cc83e267a9ff4ed6b40d3ca26c0",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}

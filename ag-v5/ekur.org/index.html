@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ekur · Dağ evinden araştırma masasına.</title><meta name="description" content="Mekân, ekip ve üretim planı üzerinden bir çalışma konaklaması tasarla.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="kultur" data-domain="ekur.org">
+  <header><p>Ekur <span>· Kültür ve arşiv</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Dağ evinden araştırma masasına.</h1><p class="description">Mekân, ekip ve üretim planı üzerinden bir çalışma konaklaması tasarla.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Mekân · çalışma alanı</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="çalışma alanı" aria-pressed="false">Mekân</button><button type="button" data-action="ortak oturum" aria-pressed="false">Ekip</button><button type="button" data-action="teslim planı" aria-pressed="false">Üretim</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Mekân</b></p>
+      <p id="choice-next">çalışma alanı</p></div>
+      <noscript><ul><li><b>Mekân</b> · çalışma alanı</li><li><b>Ekip</b> · ortak oturum</li><li><b>Üretim</b> · teslim planı</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://ekur.org/zirve/">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

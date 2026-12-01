@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Victoria Home UK · Odayı kullanımından tasarla.</title><meta name="description" content="Bir iç mekân için gün ışığı, yerleşim veya kullanım kararını sınamaya başla.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="atolye" data-domain="victoriahomeuk.com">
+  <header><p>Victoria Home UK <span>· Atölye</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Odayı kullanımından tasarla.</h1><p class="description">Bir iç mekân için gün ışığı, yerleşim veya kullanım kararını sınamaya başla.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Işık · pencere ve yüzey</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="pencere ve yüzey" aria-pressed="false">Işık</button><button type="button" data-action="oturum ve dolaşım" aria-pressed="false">Yerleşim</button><button type="button" data-action="günlük ihtiyaç" aria-pressed="false">Kullanım</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Işık</b></p>
+      <p id="choice-next">pencere ve yüzey</p></div>
+      <noscript><ul><li><b>Işık</b> · pencere ve yüzey</li><li><b>Yerleşim</b> · oturum ve dolaşım</li><li><b>Kullanım</b> · günlük ihtiyaç</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://victoriahomeuk.com/zirve/">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "domain": "zehracevik.com",
+  "topic": "Mekân",
+  "title": "Zehra Çevik",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\zehracevik.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [],
+  "source_status": null,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://zehracevik.com/",
+  "source_sha256": null,
+  "source_error": "<urlopen error [Errno 11002] getaddrinfo failed>",
+  "existing_locations": [
+    {
+      "root": "ToiJi",
+      "group": "AIOS",
+      "path": "C:\\ToiJi\\AIOS\\10_SITELER\\zehracevik.com",
+      "kind": "AIOS aynası",
+      "hints": []
+    },
+    {
+      "root": "ToiJi",
+      "group": "zehra",
+      "path": "C:\\ToiJi\\zehra\\zehracevik.com",
+      "kind": "Çalışma klasörü",
+      "hints": []
+    },
+    {
+      "root": "BASE RYTE",
+      "group": "20261201_CODEX_TOIJI_HACIM_8C5F",
+      "path": "C:\\BASE\\ryte\\20261201_CODEX_TOIJI_HACIM_8C5F",
+      "kind": "Yayın makbuzu",
+      "hints": []
+    }
+  ],
+  "file_sha256": {
+    "index.html": "212179487dcea017689245e584b28213e9cba5714ae1504464664362d05038ff",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}

@@ -1,0 +1,78 @@
+{
+  "domain": "auroraluxury.co.uk",
+  "topic": "Tasarım",
+  "title": "Aurora Luxury",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\auroraluxury.co.uk",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "Scene",
+      "url": "https://auroraluxury.co.uk/zirve/sahne.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Game",
+      "url": "https://auroraluxury.co.uk/zirve/oyun.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Aurora Luxury",
+      "url": "https://auroraluxury.co.uk/zirve/index.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Flow",
+      "url": "https://auroraluxury.co.uk/zirve/akis.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Window",
+      "url": "https://auroraluxury.co.uk/zirve/pencere.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AR",
+      "url": "https://auroraluxury.co.uk/zirve/ar.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://auroraluxury.co.uk/zirve/",
+  "source_sha256": "ba825c7893b8f7644f794071b8064db91d5c817dc024c3b502e433953db6deb1",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "Codekafa",
+      "group": "selin",
+      "path": "C:\\codekafa\\selin\\auroraluxury.co.uk",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "canli-site/index.html"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "9ef97c8581ba048c6858bac9b20dbf6d0e344df621fa0a01305cdaf54990f0ee",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": false
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Codekafa · Fikri çalışan bir çıktıya taşı.</title><meta name="description" content="İstek, üretilen dosya ve tekrar test arasındaki bağlantıyı seç.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="sistem" data-domain="codekafa.com">
+  <header><p>Codekafa <span>· İş ve teknoloji</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Fikri çalışan bir çıktıya taşı.</h1><p class="description">İstek, üretilen dosya ve tekrar test arasındaki bağlantıyı seç.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Görev · tek beklenen çıktı</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="tek beklenen çıktı" aria-pressed="false">Görev</button><button type="button" data-action="sürüm ve dosya yolu" aria-pressed="false">Devir</button><button type="button" data-action="kanıt ve geri dönüş" aria-pressed="false">Kabul</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Görev</b></p>
+      <p id="choice-next">tek beklenen çıktı</p></div>
+      <noscript><ul><li><b>Görev</b> · tek beklenen çıktı</li><li><b>Devir</b> · sürüm ve dosya yolu</li><li><b>Kabul</b> · kanıt ve geri dönüş</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://www.codekafa.com/zirve/">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+{
+  "domain": "ryte-kapasite.ertanaraz.com",
+  "topic": "Üretim",
+  "title": "İmkânları görünür kıl",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\ryte-kapasite.ertanaraz.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://ryte-kapasite.ertanaraz.com/ryte-kapasite.html",
+  "source_sha256": "4fcf4e52b5fa2e562429abca741aa6f2d594e1931f7fc2a45e26103e67c5afa5",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "YaNKI",
+      "group": "Gaia",
+      "path": "C:\\YaNKI\\Gaia\\ryte-kapasite.ertanaraz.com",
+      "kind": "Çalışma klasörü",
+      "hints": []
+    }
+  ],
+  "file_sha256": {
+    "index.html": "fbe181215b277e087bd7d6b9bed8583d969bed9b0e804bd31aab21aa43d4a94b",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}

@@ -1,0 +1,169 @@
+{
+  "domain": "selinahbap.com",
+  "topic": "Üretim",
+  "title": "Teknolojiyle yeni bir imkân",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\selinahbap.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "Önceki ana sayfa",
+      "url": "https://www.selinahbap.com/deney-sahnesi-1601b142dfb4.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Yaklaşım",
+      "url": "https://www.selinahbap.com/yaklasim",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Hakkımızda",
+      "url": "https://www.selinahbap.com/kurumsal.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Çalışma alanı",
+      "url": "https://www.selinahbap.com/calisma-alani",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Proje brifini incele",
+      "url": "https://www.selinahbap.com/calisma-rehberi/brif.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Tüm yayın dizini",
+      "url": "https://www.selinahbap.com/tum-linkler/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Türkçe & İşaret Selin × Codekafa Pusula & İşaret Bebek-ebeveyn Türkçe konuşma/işaret tahtası, SELIN-",
+      "url": "https://www.selinahbap.com/selin-pusula-isaret/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "İletişim · Yeni Türkçe konuşma ve işaret sistemi Bebekler, ebeveynler ve GPT’ler için 24 kavram, el ",
+      "url": "https://www.selinahbap.com/turkce-konusma-isaret/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "İletişim 12-sözcük işaret tahtası Bebek, ebeveyn ve GPT için hızlı Türkçe sözcük ve cümle tahtası.",
+      "url": "https://www.selinahbap.com/isaret",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Üretim Kapı atlası Üretim rolüne göre paylaşılabilir bir çalışma adresi bul.",
+      "url": "https://www.selinahbap.com/kapilar",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Üretim Çalışma masası Proje ekranlarını yan yana aç ve çalışmayı takip et.",
+      "url": "https://www.selinahbap.com/masaustu.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Ekip Ekip kapısı Ortak çalışma alanlarını ve ekip girişlerini aç.",
+      "url": "https://www.selinahbap.com/ekip-kapisi.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Ekip İş dağıtımı Her teslim için bir sahip ve bir kontrol adımı tanımla.",
+      "url": "https://www.selinahbap.com/calisma-rehberi/is-dagitimi.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Doğrulama Teslim doğrulayıcısı Görev ve teslim bilgileri için SHA-256 özeti oluştur.",
+      "url": "https://www.selinahbap.com/prizma-teslim/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Konuşma & İşaret Türkçe Konuşma & İşaret Bebekler, TİD ve GPT akışı için 24 kartlık çok kipli stüdyo",
+      "url": "https://www.selinahbap.com/prizma-konusma-isaret/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "BoulderDash AIOS / GAIA Kokpiti 32 slot vs 1 merkez hesabı, RTX 3090 0-kredi motor ve Higgsfield büt",
+      "url": "https://www.selinahbap.com/prizma-boulderdash-kokpit/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Doğrulama Terazi ölçümleri Yayın ve kaynak kayıtlarında hangi ölçümlerin alındığını gör.",
+      "url": "https://www.selinahbap.com/olcum/",
+      "category": "Bilgi",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Teknik sergiyi aç",
+      "url": "https://www.selinahbap.com/teknik-sergi/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Gizlilik",
+      "url": "https://www.selinahbap.com/gizlilik",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://www.selinahbap.com/",
+  "source_sha256": "b08bf979ff13c12522df28ca9a1d329d5c79c1b95e771e2cd5754a4af2488cdb",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "YaNKI",
+      "group": "boulderdash",
+      "path": "C:\\YaNKI\\boulderdash\\selinahbap.com",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        ".git",
+        "vercel.json",
+        "index.html"
+      ]
+    },
+    {
+      "root": "YaNKI",
+      "group": "Gaia",
+      "path": "C:\\YaNKI\\Gaia\\selinahbap.com",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "vercel.json",
+        "index.html",
+        "canli-site/index.html"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "e05cab6a63afcd2f7d6c84edeb91a6c315897702e267d0efdb68a2ec2de50430",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}

@@ -1,0 +1,39 @@
+{
+  "domain": "base.domains",
+  "topic": "Üretim",
+  "title": "Alan adından üretime",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\base.domains",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [],
+  "source_status": null,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://base.domains/",
+  "source_sha256": null,
+  "source_error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "existing_locations": [
+    {
+      "root": "Codekafa",
+      "group": "1903",
+      "path": "C:\\codekafa\\1903\\base.domains",
+      "kind": "Çalışma klasörü",
+      "hints": []
+    }
+  ],
+  "file_sha256": {
+    "index.html": "fa5bad324c1e6b8de2380008f6041171ffb9250901d8935da54a5a6c6185f6db",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": false
+}

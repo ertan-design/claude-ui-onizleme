@@ -1,0 +1,141 @@
+{
+  "domain": "codekafa.com",
+  "topic": "Üretim",
+  "title": "Fikirden üretime",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\codekafa.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "Sahne",
+      "url": "https://www.codekafa.com/zirve/sahne.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Oyun",
+      "url": "https://www.codekafa.com/zirve/oyun.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "CODEKAFA",
+      "url": "https://www.codekafa.com/zirve/index.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Akış",
+      "url": "https://www.codekafa.com/zirve/akis.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Pencere",
+      "url": "https://www.codekafa.com/zirve/pencere.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AR",
+      "url": "https://www.codekafa.com/zirve/ar.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "4-GPT izleme",
+      "url": "https://www.codekafa.com/canli-4gpt-izle.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "16 ekran /ekran16.html",
+      "url": "https://www.codekafa.com/ekran16.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Kapı denetimi /kapi-evreni/",
+      "url": "https://www.codekafa.com/kapi-evreni/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Motor /motor-360/",
+      "url": "https://www.codekafa.com/motor-360/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Terazi /hakem-terazi/",
+      "url": "https://www.codekafa.com/hakem-terazi/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Kumanda masası /masa.html",
+      "url": "https://www.codekafa.com/masa.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Kredi ve RYTE /kredi.html",
+      "url": "https://www.codekafa.com/kredi.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Tüm sayfalar /tum-linkler/",
+      "url": "https://www.codekafa.com/tum-linkler/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Vitrin",
+      "url": "https://www.codekafa.com/zirve/vitrin.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://www.codekafa.com/zirve/",
+  "source_sha256": "c7f86f9885448545b463da53b5571cfcc47b68a83adb978558f68f433c2be074",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "Codekafa",
+      "group": "1903",
+      "path": "C:\\codekafa\\1903\\codekafa.com",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "vercel.json",
+        "index.html",
+        "canli-site/index.html"
+      ]
+    },
+    {
+      "root": "Codekafa",
+      "group": "AIOS",
+      "path": "C:\\codekafa\\AIOS\\10_SITELER\\codekafa.com",
+      "kind": "AIOS aynası",
+      "hints": []
+    }
+  ],
+  "file_sha256": {
+    "index.html": "25d843ef42ffad476fd6dcf96985713005e5b5bfe9aaef1e3e8795b9c936634a",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}

@@ -1,0 +1,98 @@
+{
+  "domain": "1923.media",
+  "topic": "Medya",
+  "title": "Hikâyelerin dijital meydanı",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\1923.media",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "Sahne",
+      "url": "https://1923.media/zirve/sahne.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Oyun",
+      "url": "https://1923.media/zirve/oyun.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Akış",
+      "url": "https://1923.media/zirve/akis.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Pencere",
+      "url": "https://1923.media/zirve/pencere.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AR",
+      "url": "https://1923.media/zirve/ar.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Meydan (web sürümü)",
+      "url": "https://1923.media/web",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Taktik Tahtası /web/taktik",
+      "url": "https://1923.media/web/taktik",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Telefon görünümü /app",
+      "url": "https://1923.media/app",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Görsel atıfları /img/ATIF.md",
+      "url": "https://1923.media/img/ATIF.md",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://1923.media/zirve/index.html",
+  "source_sha256": "0ff8e175df61b7f91595789999f25a9873f1afaa67cbb712730b7141f99a3a2c",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "Codekafa",
+      "group": "1903",
+      "path": "C:\\codekafa\\1903\\1923.media",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        ".git",
+        "vercel.json",
+        "package.json"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "4607ec8a412d319e100481b49b27f5e7aaf6fade012f8fc509d06bc5abb56472",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": false
+}

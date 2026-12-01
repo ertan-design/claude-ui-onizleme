@@ -1,0 +1,26 @@
+/* CLAUDE · AG ana sayfa UI/UX katmani · ag.css'ten SONRA. Codex dosyalarina dokunmaz. 5120 px'te Codex olculeri (48 px) korunur. */
+:root{font-size:clamp(16px,.75vw + 10px,48px)}
+h1{font-size:clamp(2.2rem,3.6vw,3.65rem);text-wrap:balance}
+h2{font-size:clamp(1.5rem,2.2vw,2.3rem)}
+header{position:sticky;top:0;z-index:10;background:var(--paper,#fff7ea);border-bottom-width:max(2px,.06rem)}
+:focus-visible{outline-width:max(3px,.1rem);outline-offset:max(2px,.12rem)}
+figure{position:relative;overflow:hidden;border-width:max(2px,.06rem);border-top-width:max(10px,.37rem);transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;transform-style:preserve-3d}
+figure.c-egik{box-shadow:0 1.5rem 3rem -1.5rem #0e1b31}
+#stage{display:block;width:100%;height:auto}
+.c-ortu{position:absolute;left:0;top:0;width:100%;pointer-events:none}
+figcaption{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem}
+.c-dur{position:absolute;top:.5rem;right:.5rem;z-index:3;appearance:none;font:inherit;font-size:.8rem;font-weight:650;border:1px solid #ffffff55;background:#0006;color:#fff;border-radius:999px;padding:.2rem .7rem;min-height:44px;cursor:pointer}
+.c-dur[aria-pressed=true]{background:#fff;color:#0e1b31}
+.options button,.actions a,.actions button,a.primary,header a,footer a{min-height:max(44px,1.6rem);display:inline-flex;align-items:center}
+.options button{transition:transform .15s,box-shadow .2s}
+.options button:hover{transform:translateY(-2px)}
+.options button[aria-pressed=true]{box-shadow:0 .3rem 1rem -.4rem var(--band,#2F5FA3)}
+.choice.updated{animation:c-nabiz .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes c-nabiz{0%{transform:scale(1)}35%{transform:scale(1.03)}100%{transform:scale(1)}}
+.hero>div:first-child>*{animation:c-gir .7s cubic-bezier(.2,.8,.2,1) both}
+.hero>div:first-child>*:nth-child(2){animation-delay:.07s}.hero>div:first-child>*:nth-child(3){animation-delay:.14s}
+figure{animation:c-gir .9s .1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes c-gir{from{transform:translateY(16px)}to{transform:none}}
+@media(max-width:900px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){body:not(.c-hareket) *,body:not(.c-hareket) *::before,body:not(.c-hareket) *::after{animation:none!important;transition:none!important}body:not(.c-hareket) .c-ortu{display:none}}
+@media print{.c-ortu,.c-dur{display:none}}

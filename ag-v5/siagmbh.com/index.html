@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIA GmbH · Bir projeyi teknik brifle başlat.</title><meta name="description" content="Amaç, gereksinim ve kabul testi alanlarını ilk görüşmede netleştir.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="atolye" data-domain="siagmbh.com">
+  <header><p>SIA GmbH <span>· Atölye</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Bir projeyi teknik brifle başlat.</h1><p class="description">Amaç, gereksinim ve kabul testi alanlarını ilk görüşmede netleştir.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Amaç · kullanım ve kapsam</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="kullanım ve kapsam" aria-pressed="false">Amaç</button><button type="button" data-action="malzeme ve ölçü" aria-pressed="false">Teknik</button><button type="button" data-action="ölçüm ve teslim" aria-pressed="false">Kabul</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Amaç</b></p>
+      <p id="choice-next">kullanım ve kapsam</p></div>
+      <noscript><ul><li><b>Amaç</b> · kullanım ve kapsam</li><li><b>Teknik</b> · malzeme ve ölçü</li><li><b>Kabul</b> · ölçüm ve teslim</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://siagmbh.com/zirve/">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

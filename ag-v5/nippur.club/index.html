@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nippur Club · Bir keşif için ilk izi seç.</title><meta name="description" content="Sergi akışında şehir, yapı ve nesne okumalarını bir arada tut.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="kultur" data-domain="nippur.club">
+  <header><p>Nippur Club <span>· Kültür ve arşiv</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Bir keşif için ilk izi seç.</h1><p class="description">Sergi akışında şehir, yapı ve nesne okumalarını bir arada tut.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Şehir · süreklilik</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="süreklilik" aria-pressed="false">Şehir</button><button type="button" data-action="plan ve kesit" aria-pressed="false">Yapı</button><button type="button" data-action="etiket ve bağlam" aria-pressed="false">Nesne</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Şehir</b></p>
+      <p id="choice-next">süreklilik</p></div>
+      <noscript><ul><li><b>Şehir</b> · süreklilik</li><li><b>Yapı</b> · plan ve kesit</li><li><b>Nesne</b> · etiket ve bağlam</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://nippur.club/">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

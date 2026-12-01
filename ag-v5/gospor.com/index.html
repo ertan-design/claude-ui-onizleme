@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GoSpor · Oyunu tek çizgi üstünde takip et.</title><meta name="description" content="Bir takımın konumunu, geçişini ve maç delilini ayrı seç.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="saha" data-domain="gospor.com">
+  <header><p>GoSpor <span>· Spor</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Oyunu tek çizgi üstünde takip et.</h1><p class="description">Bir takımın konumunu, geçişini ve maç delilini ayrı seç.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Diziliş · başlangıç geometrisi</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="başlangıç geometrisi" aria-pressed="false">Diziliş</button><button type="button" data-action="top yönü" aria-pressed="false">Geçiş</button><button type="button" data-action="maç anı" aria-pressed="false">Arşiv</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Diziliş</b></p>
+      <p id="choice-next">başlangıç geometrisi</p></div>
+      <noscript><ul><li><b>Diziliş</b> · başlangıç geometrisi</li><li><b>Geçiş</b> · top yönü</li><li><b>Arşiv</b> · maç anı</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://www.gospor.com/">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

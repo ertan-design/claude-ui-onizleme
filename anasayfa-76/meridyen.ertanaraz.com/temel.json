@@ -1,0 +1,46 @@
+{
+  "domain": "meridyen.ertanaraz.com",
+  "topic": "Üretim",
+  "title": "Üretimin meridyeni",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\meridyen.ertanaraz.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "← RYTE Vitrini",
+      "url": "https://meridyen.ertanaraz.com/ryte_vitrin",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://meridyen.ertanaraz.com/rytela_meridyen",
+  "source_sha256": "bbb4814b2d00fc720dc9c7e780ff78c4f750208888a857780acf09995f14fbfc",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "YaNKI",
+      "group": "Gaia",
+      "path": "C:\\YaNKI\\Gaia\\meridyen.ertanaraz.com",
+      "kind": "Çalışma klasörü",
+      "hints": []
+    }
+  ],
+  "file_sha256": {
+    "index.html": "d9dfc2e546f3aac4a53a1d399a6d50255523a2add4730019e36f1e6a7ba92133",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}

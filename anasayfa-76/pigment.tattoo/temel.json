@@ -1,0 +1,70 @@
+{
+  "domain": "pigment.tattoo",
+  "topic": "Tasarım",
+  "title": "Motifin aralığı",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\pigment.tattoo",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "Önceki ana sayfa",
+      "url": "https://pigment.tattoo/toiji-onceki.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://pigment.tattoo/",
+  "source_sha256": "2fb44d9e6e6099792a316f526a6ee74b1e01a20a2d3774e43afba44330e521da",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "ToiJi",
+      "group": "pigment",
+      "path": "C:\\ToiJi\\pigment\\pigment.tattoo",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "vercel.json",
+        "index.html"
+      ]
+    },
+    {
+      "root": "RYTE",
+      "group": "nami-yuzey-20261201",
+      "path": "C:\\ryte\\nami-yuzey-20261201\\pigment.tattoo",
+      "kind": "Teslim klasörü",
+      "hints": []
+    },
+    {
+      "root": "BASE RYTE",
+      "group": "20261201_CODEX_TOIJI_HACIM_8C5F",
+      "path": "C:\\BASE\\ryte\\20261201_CODEX_TOIJI_HACIM_8C5F",
+      "kind": "Yayın makbuzu",
+      "hints": []
+    },
+    {
+      "root": "BASE RYTE",
+      "group": "20261201_CODEX_TOIJI_KESFET_72D9",
+      "path": "C:\\BASE\\ryte\\20261201_CODEX_TOIJI_KESFET_72D9",
+      "kind": "Yayın makbuzu",
+      "hints": []
+    }
+  ],
+  "file_sha256": {
+    "index.html": "f909591853fa7cfeda0d412ae7b83a7b084128e536db0d9b96336374d356c2af",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": false
+}

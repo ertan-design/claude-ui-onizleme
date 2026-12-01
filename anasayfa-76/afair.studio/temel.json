@@ -1,0 +1,188 @@
+{
+  "domain": "afair.studio",
+  "topic": "Tasarım",
+  "title": "Malzemeden sahneye",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\afair.studio",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "8D Ses & Dokuma Uçuş Atölyesi Karbon arşivinden kurtarılan 8D uzamsal ses ve çift WebGL dokuma-uçuş ",
+      "url": "https://www.afair.studio/atolye-8d-ses-ucus/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "PRIZMA · 8D Sürreal İpek, Makro Levha & 8D Ses Final WebGL 60×60 8D sürreal morf, StereoPanner 8D rü",
+      "url": "https://www.afair.studio/prizma-final-8d-dokuma/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "rufat.afair.studio Özel Atölye →",
+      "url": "https://www.afair.studio/rufat",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "6-Pantone TCX 8B İpek & Ses →",
+      "url": "https://www.afair.studio/final/atolye-8d-ses-ucus/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AFAIR STUDIO · Deneyimler",
+      "url": "https://www.afair.studio/deneyimler/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AFAIR STUDIO · Tasarımcı 360° İpek Tezgâhı & Pantone TCX",
+      "url": "https://www.afair.studio/prizma/atolye/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "ATAŞEHİR × AFAIR · Dokun, Çevir, Şehre Uç",
+      "url": "https://www.afair.studio/prizma-atolye/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AFAIR Studio — Deneyimler",
+      "url": "https://www.afair.studio/sayfalar/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "STUDIO · ALT ALAN · Kendi atölyeni çevir.",
+      "url": "https://www.afair.studio/tasarimci-studyo/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Her kapı bir sahne. · AFAIR Studio",
+      "url": "https://www.afair.studio/teknik-sergi/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Dila · Hareket Atölyesi",
+      "url": "https://www.afair.studio/dila-hareket-atolyesi/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AFAIR LIVE × STUDIO · DİLA AI — 8 Konsept Senkron Sahnesi (Front 1)",
+      "url": "https://www.afair.studio/dila-prova.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Lif Atölyesi · AFAIR Studio",
+      "url": "https://www.afair.studio/lif-atolyesi/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Kumaş fikrini bul. · AFAIR Studio",
+      "url": "https://www.afair.studio/lif-atolyesi-giris.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "444.050 kapı. Her piksel bir kapı adresi. · AFAIR Studio",
+      "url": "https://www.afair.studio/podyum-sahne/kapi/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Dila renk ve prova atölyesi →",
+      "url": "https://www.afair.studio/ozellikler/dila-atolyesi/index.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Paket atölyesi →",
+      "url": "https://www.afair.studio/ozellikler/paket-atolyesi/index.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Koleksiyonunu hazırla →",
+      "url": "https://www.afair.studio/ozellikler/koleksiyon-atolyesi/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Dila atölye v2 →",
+      "url": "https://www.afair.studio/final-terazi/karbon-atolye-v2/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Koleksiyon sergisi · AFAIR STUDIO",
+      "url": "https://www.afair.studio/calisma-rehberi/koleksiyon.html",
+      "category": "Koleksiyon",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Koleksiyon pasaportu",
+      "url": "https://www.afair.studio/ozellikler/pasaport/",
+      "category": "Koleksiyon",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Tasarımcı Alanları →",
+      "url": "https://www.afair.studio/tasarimci-alanlari.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Başka İstanbul Yok · Kartela",
+      "url": "https://www.afair.studio/kartela/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Pantone & Kelvin Kroma Aynası",
+      "url": "https://www.afair.studio/final/kroma-aynasi/",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://www.afair.studio/",
+  "source_sha256": "9cefb2b79029d93806f9017836c0ade280cc207e9a3e01a0aa1fdea640615937",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "YaNKI",
+      "group": "AtAsehir",
+      "path": "C:\\YaNKI\\AtAsehir\\afair.studio",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "vercel.json",
+        "index.html",
+        "canli-site/index.html"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "6360d2cdc782c1dc5cf8339ef74f217974ca0fa36768f555a495752e2bd9d7b5",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": false
+}

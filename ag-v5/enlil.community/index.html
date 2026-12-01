@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enlil Community · Bir konu etrafında topluluğu topla.</title><meta name="description" content="Soru, buluşma ve açık ortak kayıtla çalışma çemberi planla.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="kultur" data-domain="enlil.community">
+  <header><p>Enlil Community <span>· Kültür ve arşiv</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Bir konu etrafında topluluğu topla.</h1><p class="description">Soru, buluşma ve açık ortak kayıtla çalışma çemberi planla.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Soru · gündem önerisi</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="gündem önerisi" aria-pressed="false">Soru</button><button type="button" data-action="oturum dizisi" aria-pressed="false">Buluşma</button><button type="button" data-action="alınan kararlar" aria-pressed="false">Kayıt</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Soru</b></p>
+      <p id="choice-next">gündem önerisi</p></div>
+      <noscript><ul><li><b>Soru</b> · gündem önerisi</li><li><b>Buluşma</b> · oturum dizisi</li><li><b>Kayıt</b> · alınan kararlar</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://enlil.community/">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

@@ -1,0 +1,53 @@
+/* CLAUDE · ana sayfa UI/UX final katmani · Codex temel.css'ten SONRA yuklenir.
+   Codex slot/kimliklerine dokunmaz. 5120 px'te Codex olculeri (48 px taban) korunur; daha dar ekranda akiskan kuculur. */
+:root{font-size:clamp(16px,.75vw + 10px,48px)}
+body{font-size:1rem;line-height:1.5;font-family:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+header,main,footer{padding:.85rem 1.35rem}
+header{gap:.7rem;border-bottom-width:max(2px,.06rem);position:sticky;top:0;z-index:20;background:var(--paper);background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.brand{font-size:1.05rem;letter-spacing:-.01em}
+.topnav{gap:.5rem}.topnav a{text-decoration:none;padding:.3rem .55rem;border-radius:.4rem;font-weight:600}.topnav a:hover{background:color-mix(in srgb,var(--aqua) 55%,transparent)}
+h1{font-size:clamp(2.3rem,3.6vw,3.85rem);margin:.5rem 0 .85rem;text-wrap:balance}
+h2{font-size:clamp(1.5rem,1.6vw + .4rem,1.5rem);margin:0 0 .7rem;text-wrap:balance}
+h3{font-size:clamp(1.12rem,.6vw + .8rem,1.17rem);margin:0 0 .5rem}
+.lead{margin:0 0 .85rem;font-size:1.08rem;text-wrap:pretty}
+.hero{gap:1.65rem;padding:1.65rem 0}
+.action,.chip,button{border-width:max(2px,.06rem);border-radius:.36rem;padding:.42rem .6rem;min-height:max(44px,2.08rem);font-weight:600}
+.actionrow{gap:.5rem}
+.action.primary{box-shadow:0 .2rem .9rem -.35rem var(--blue)}
+.hero-art{min-height:9.2rem;border-width:max(2px,.06rem);border-radius:.75rem;isolation:isolate}
+.hero-art svg{height:9.2rem;transition:opacity .8s}
+.hero-art .hint{font-size:.9rem;bottom:.42rem;left:.58rem;right:.58rem;padding:.18rem .42rem;border-radius:.25rem;z-index:3}
+.area{padding:1.35rem 0;border-top-width:max(2px,.06rem);scroll-margin-top:3.2rem}
+.toolbar{gap:.5rem;margin:.75rem 0}.searchlabel{flex:1 1 13.3rem}.searchlabel span{margin-bottom:.33rem;font-weight:600}
+input{border-width:max(2px,.06rem);border-radius:.36rem;padding:.42rem .55rem;min-height:max(44px,2.08rem)}
+.filters{gap:.33rem}
+.grid{gap:.58rem}
+.card{border-width:max(2px,.06rem);border-radius:.5rem;padding:.67rem;gap:.5rem;background:color-mix(in srgb,var(--paper) 70%,white);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.card:nth-child(3n+1),.card:nth-child(3n+2),.card:nth-child(3n){border-top-width:.33rem}
+.card:hover{transform:translateY(-.08rem);box-shadow:0 .5rem 1.4rem -.8rem var(--blue)}
+.card>p:first-child{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;opacity:.75}
+.notes{border-left-width:.25rem;padding:.33rem .58rem}
+details{border-width:max(2px,.06rem);border-radius:.42rem;padding:.58rem;margin:.5rem 0}
+li{margin:.42rem 0}
+.collection{border-radius:.5rem;padding:.75rem}
+.stages{gap:.5rem}.stage{padding:.58rem;border-radius:.5rem}.stage p{margin:.25rem 0}.count{font-size:1.5rem}
+footer p{margin:.33rem 0}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline-width:max(3px,.17rem);outline-offset:max(2px,.12rem)}
+.skip{z-index:30;left:.5rem;padding:.42rem .6rem;border-radius:.3rem;font-weight:700}
+/* canli cizim */
+.c-tuval{position:absolute;inset:0;width:100%;height:100%;z-index:1;touch-action:pan-y pinch-zoom;cursor:crosshair}
+.hero-art.c-canli svg{opacity:.16}
+.c-dur{font-size:.85rem;border-radius:999px}
+.c-dur[aria-pressed=true]{background:var(--blue);color:#fff}
+/* kart girisi */
+.c-gir .card{transform:translateY(.6rem)}
+.c-gir .card.c-gorundu{transform:none;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+@media(min-width:3000px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:1600px){header,main,footer{padding:.85rem 1rem}.hero{gap:1rem;padding:1rem 0}.hero-art{min-height:13rem}.hero-art svg{height:13rem}}
+@media(max-width:850px){header{position:static}.brand{font-size:1.1rem}.topnav{margin-top:.5rem}header,main,footer{padding:.75rem 1rem}h1{font-size:clamp(2rem,9vw,2.6rem)}.hero-art{min-height:15rem}.hero-art svg{height:15rem}.card{padding:.85rem}.hero-art .hint{margin:.5rem;font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){.c-gir .card{opacity:1;transform:none}.card,.hero-art svg{transition:none}}
+/* dokunma hedefleri: en az 44 px (WCAG 2.5.5 / 2.5.8) */
+.skip,.brand,.topnav a,footer a,.collection a{display:inline-flex;align-items:center;min-height:max(44px,1.9rem)}
+.c-dur{min-height:max(44px,1.7rem)}
+.c-yol{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+@media print{.c-gir .card{opacity:1!important;transform:none!important;transition:none!important}.c-tuval,.c-dur{display:none}.hero-art.c-canli svg{opacity:1}header{position:static}}

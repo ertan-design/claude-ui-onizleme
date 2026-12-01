@@ -1,0 +1,48 @@
+{
+  "domain": "emre.ertanaraz.com",
+  "topic": "Üretim",
+  "title": "Üretimin açık defteri",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\emre.ertanaraz.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://emre.ertanaraz.com/emre",
+  "source_sha256": "44e6ee1b98c27b137c4c4b714fd6a654ad449679a01aec74ba0c10b3b15849ac",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "YaNKI",
+      "group": "AIOS",
+      "path": "C:\\YaNKI\\AIOS\\10_SITELER\\emre.ertanaraz.com",
+      "kind": "AIOS aynası",
+      "hints": []
+    },
+    {
+      "root": "YaNKI",
+      "group": "Gaia",
+      "path": "C:\\YaNKI\\Gaia\\emre.ertanaraz.com",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "index.html"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "b782ddaedcec7d336a743e211ade8aea4f7b70ec8526a1a85498829e9e948d55",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}

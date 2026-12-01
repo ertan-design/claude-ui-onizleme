@@ -1,0 +1,46 @@
+{
+  "domain": "aios.forum",
+  "topic": "Üretim",
+  "title": "Ortak üretim alanı",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\aios.forum",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [],
+  "source_status": null,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://aios.forum/",
+  "source_sha256": null,
+  "source_error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "existing_locations": [
+    {
+      "root": "Codekafa",
+      "group": "AIOS",
+      "path": "C:\\codekafa\\AIOS\\10_SITELER\\aios.forum",
+      "kind": "AIOS aynası",
+      "hints": []
+    },
+    {
+      "root": "Codekafa",
+      "group": "tabut",
+      "path": "C:\\codekafa\\tabut\\AIOS.forum",
+      "kind": "Çalışma klasörü",
+      "hints": []
+    }
+  ],
+  "file_sha256": {
+    "index.html": "54ac3faa0a4a60b3efc50674fc168c1ce677d440d1dbec51eac0ac28a4cbba2f",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": false
+}

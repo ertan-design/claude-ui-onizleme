@@ -1,0 +1,175 @@
+{
+  "domain": "baskaistanbulyok.com",
+  "topic": "Kent",
+  "title": "İstanbul’a başka bir bakış",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\baskaistanbulyok.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "Routes",
+      "url": "https://baskaistanbulyok.com/explore",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Places",
+      "url": "https://baskaistanbulyok.com/places",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Sign in",
+      "url": "https://baskaistanbulyok.com/login",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Kaytan Lounge",
+      "url": "https://baskaistanbulyok.com/places/kaytan-lounge",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Anadolu Kavağı and Yoros Castle Historic site · Beykoz",
+      "url": "https://baskaistanbulyok.com/places/anadolu-kavagi-yoros",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Balat and Fener Neighbourhood · Fatih",
+      "url": "https://baskaistanbulyok.com/places/balat-fener",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Basilica Cistern Historic site · Fatih",
+      "url": "https://baskaistanbulyok.com/places/basilica-cistern",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "My tickets",
+      "url": "https://baskaistanbulyok.com/account",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "About",
+      "url": "https://baskaistanbulyok.com/about",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "TV",
+      "url": "https://baskaistanbulyok.com/tv",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Terms",
+      "url": "https://baskaistanbulyok.com/terms",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Privacy",
+      "url": "https://baskaistanbulyok.com/privacy",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Beylerbeyi Palace Palace · Üsküdar",
+      "url": "https://baskaistanbulyok.com/places/beylerbeyi-palace",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Blue Mosque Mosque · Fatih",
+      "url": "https://baskaistanbulyok.com/places/blue-mosque",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Büyükada Park · Adalar",
+      "url": "https://baskaistanbulyok.com/places/buyukada",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Chora Church (Kariye) Historic site · Fatih",
+      "url": "https://baskaistanbulyok.com/places/chora-church",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Dolmabahçe Palace Palace · Beşiktaş",
+      "url": "https://baskaistanbulyok.com/places/dolmabahce-palace",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Emirgan Park Park · Sarıyer",
+      "url": "https://baskaistanbulyok.com/places/emirgan-park",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Eyüp Sultan Mosque Mosque · Eyüpsultan",
+      "url": "https://baskaistanbulyok.com/places/eyup-sultan-mosque",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Galata Tower Landmark · Beyoğlu",
+      "url": "https://baskaistanbulyok.com/places/galata-tower",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Green Corner Cafe & Restaurant",
+      "url": "https://baskaistanbulyok.com/places/green-corner",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://baskaistanbulyok.com/",
+  "source_sha256": "81eddb99643c3ce148eab65b57eb25de03ca48c23e8be5888f8c4645f4c9ee05",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "YaNKI",
+      "group": "AIOS",
+      "path": "C:\\YaNKI\\AIOS\\10_SITELER\\baskaistanbulyok.com",
+      "kind": "AIOS aynası",
+      "hints": []
+    },
+    {
+      "root": "YaNKI",
+      "group": "AtAsehir",
+      "path": "C:\\YaNKI\\AtAsehir\\baskaistanbulyok.com",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "index.html"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "0858932dff8b377c5901e6f902a7acbddd27cfc282e9596fa4dec5492408f363",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}

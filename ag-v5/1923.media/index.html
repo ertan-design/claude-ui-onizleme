@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1923 Media · Bir tarihi, kanıtlarıyla anlat.</title><meta name="description" content="Bir arşiv sergisinde görseli, belgeyi ve yayın metnini aynı akışta düşün.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="kultur" data-domain="1923.media">
+  <header><p>1923 Media <span>· Kültür ve arşiv</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Bir tarihi, kanıtlarıyla anlat.</h1><p class="description">Bir arşiv sergisinde görseli, belgeyi ve yayın metnini aynı akışta düşün.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Belge · tarih ve kaynak</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="tarih ve kaynak" aria-pressed="false">Belge</button><button type="button" data-action="lisans ve alt yazı" aria-pressed="false">Görsel</button><button type="button" data-action="kısa anlatı" aria-pressed="false">Yayın</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Belge</b></p>
+      <p id="choice-next">tarih ve kaynak</p></div>
+      <noscript><ul><li><b>Belge</b> · tarih ve kaynak</li><li><b>Görsel</b> · lisans ve alt yazı</li><li><b>Yayın</b> · kısa anlatı</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://1923.media/zirve/index.html">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

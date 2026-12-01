@@ -1,0 +1,48 @@
+{
+  "domain": "wallsbutik.com",
+  "topic": "Tasarım",
+  "title": "Walls Butik",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\wallsbutik.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [],
+  "source_status": null,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://wallsbutik.com/",
+  "source_sha256": null,
+  "source_error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+  "existing_locations": [
+    {
+      "root": "Codekafa",
+      "group": "AIOS",
+      "path": "C:\\codekafa\\AIOS\\10_SITELER\\wallsbutik.com",
+      "kind": "AIOS aynası",
+      "hints": []
+    },
+    {
+      "root": "Codekafa",
+      "group": "selin",
+      "path": "C:\\codekafa\\selin\\wallsbutik.com",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "canli-site/index.html"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "3ab62c3c0dbdfe76f0e4becbd41cb2b742885b56d65fb9641d2c64a7b7c04f36",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}

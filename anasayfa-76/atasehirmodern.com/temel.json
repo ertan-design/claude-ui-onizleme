@@ -1,0 +1,123 @@
+{
+  "domain": "atasehirmodern.com",
+  "topic": "Kent",
+  "title": "Ataşehir’in yaşam haritası",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\atasehirmodern.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "Katalog",
+      "url": "https://atasehirmodern.com/katalog",
+      "category": "Koleksiyon",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Anasayfa",
+      "url": "https://atasehirmodern.com/index",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Konsept",
+      "url": "https://atasehirmodern.com/konsept",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Sosyal Yaşam",
+      "url": "https://atasehirmodern.com/sosyal-yasam",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Lokasyon",
+      "url": "https://atasehirmodern.com/lokasyon",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Planlar",
+      "url": "https://atasehirmodern.com/planlar",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Galeri",
+      "url": "https://atasehirmodern.com/galeri",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "İletişim",
+      "url": "https://atasehirmodern.com/iletisim",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "EN",
+      "url": "https://atasehirmodern.com/homepage",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "KVKK",
+      "url": "https://atasehirmodern.com/kvkk",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Aydınlatma Metni",
+      "url": "https://atasehirmodern.com/aydinlatma-metni",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Çerez Politikası",
+      "url": "https://atasehirmodern.com/cerez-politikasi",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://atasehirmodern.com/",
+  "source_sha256": "3ad5dbc7a771bafa0148e12e329d6d5062175c1787625aab0ae042bc8500f06d",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "YaNKI",
+      "group": "AIOS",
+      "path": "C:\\YaNKI\\AIOS\\10_SITELER\\atasehirmodern.com",
+      "kind": "AIOS aynası",
+      "hints": []
+    },
+    {
+      "root": "YaNKI",
+      "group": "AtAsehir",
+      "path": "C:\\YaNKI\\AtAsehir\\atasehirmodern.com",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "vercel.json",
+        "index.html",
+        "canli-site/index.html"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "c3f3669c22656ede8e8d1723c74a4659926b169243c5da08802ac5755b987838",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}

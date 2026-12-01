@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AFAIR Studio · Bir kumaşı sergiye dönüştür.</title><meta name="description" content="Kumaş, ışık ve sergileme için birbirini izleyen üç karar.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="atolye" data-domain="afair.studio">
+  <header><p>AFAIR Studio <span>· Atölye</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Bir kumaşı sergiye dönüştür.</h1><p class="description">Kumaş, ışık ve sergileme için birbirini izleyen üç karar.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Kumaş · dokuma numunesi</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="dokuma numunesi" aria-pressed="false">Kumaş</button><button type="button" data-action="galeri ışığı provası" aria-pressed="false">Işık</button><button type="button" data-action="eser sıralaması" aria-pressed="false">Sergi</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Kumaş</b></p>
+      <p id="choice-next">dokuma numunesi</p></div>
+      <noscript><ul><li><b>Kumaş</b> · dokuma numunesi</li><li><b>Işık</b> · galeri ışığı provası</li><li><b>Sergi</b> · eser sıralaması</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://www.afair.studio/">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

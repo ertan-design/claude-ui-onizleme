@@ -1,0 +1,63 @@
+{
+  "domain": "zehracevik.studio",
+  "topic": "Tasarım",
+  "title": "Işığın içinden bak",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\zehracevik.studio",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "Önceki ana sayfa",
+      "url": "https://zehracevik.studio/toiji-onceki.html",
+      "category": "Keşif",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://zehracevik.studio/",
+  "source_sha256": "25079101ab4a9e0b8ad79a519a37d9f789ee77e5693a299e826851d31a910e07",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "ToiJi",
+      "group": "zehra",
+      "path": "C:\\ToiJi\\zehra\\zehracevik.studio",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "vercel.json",
+        "index.html"
+      ]
+    },
+    {
+      "root": "BASE RYTE",
+      "group": "20261201_CODEX_TOIJI_HACIM_8C5F",
+      "path": "C:\\BASE\\ryte\\20261201_CODEX_TOIJI_HACIM_8C5F",
+      "kind": "Yayın makbuzu",
+      "hints": []
+    },
+    {
+      "root": "BASE RYTE",
+      "group": "20261201_CODEX_TOIJI_KESFET_72D9",
+      "path": "C:\\BASE\\ryte\\20261201_CODEX_TOIJI_KESFET_72D9",
+      "kind": "Yayın makbuzu",
+      "hints": []
+    }
+  ],
+  "file_sha256": {
+    "index.html": "c81098c55a2897bf76a6ff9f27ec1cc3d1fd4987bf90632732ea79358e21963c",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": false
+}

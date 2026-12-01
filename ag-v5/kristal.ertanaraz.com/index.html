@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kristal · Ekip hafızasını bir dosyaya sığdır.</title><meta name="description" content="Girdi, devir ve kaynak dosyası için sade bir hafıza taslağı kur.">
+  <meta name="toiji-release" content="20261201-ag-sunum-v1">
+  <link rel="stylesheet" href="./ag.css"><script defer src="./ag.js"></script><link rel="stylesheet" href="./claude-ag.css"><script defer src="./claude-ag.js"></script>
+</head>
+<body data-kind="sistem" data-domain="kristal.ertanaraz.com">
+  <header><p>Kristal <span>· İş ve teknoloji</span></p></header>
+  <main>
+    <div class="hero">
+      <div><h1>Ekip hafızasını bir dosyaya sığdır.</h1><p class="description">Girdi, devir ve kaynak dosyası için sade bir hafıza taslağı kur.</p>
+      <a class="primary" href="#deneme">Bir yol seç</a></div>
+      <figure><canvas width="1000" height="500" id="stage" aria-label="Seçilebilir çalışma yollarının şeması"></canvas>
+      <figcaption id="stage-caption">Girdi · görev sınırı</figcaption></figure>
+    </div>
+    <section id="deneme" class="experiment" aria-labelledby="test">
+      <h2 id="test">İlk adımı dene</h2>
+      <div id="choices" class="options" hidden><button type="button" data-action="görev sınırı" aria-pressed="false">Girdi</button><button type="button" data-action="sonraki modelin ilk adımı" aria-pressed="false">Devir</button><button type="button" data-action="değişiklik kaydı" aria-pressed="false">Hafıza</button></div>
+      <div class="choice" aria-live="polite"><p><b id="choice-title">Girdi</b></p>
+      <p id="choice-next">görev sınırı</p></div>
+      <noscript><ul><li><b>Girdi</b> · görev sınırı</li><li><b>Devir</b> · sonraki modelin ilk adımı</li><li><b>Hafıza</b> · değişiklik kaydı</li></ul></noscript>
+      <div class="actions"><button type="button" id="download" hidden>Taslağı indir</button><a href="https://kristal.ertanaraz.com/kristal">Canlı site</a></div>
+    </section>
+  </main>
+  <footer>Toplantı taslağı · <a href="../../TOPLANTI.html">Toplantı masası</a></footer>
+</body>
+</html>

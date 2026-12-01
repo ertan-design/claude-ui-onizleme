@@ -1,0 +1,190 @@
+{
+  "domain": "ertanaraz.com",
+  "topic": "Üretim",
+  "title": "Farklı alanlar, ortak üretim",
+  "package": "C:\\ryte\\codex-anasayfalar-20261201\\siteler\\ertanaraz.com",
+  "status": "CODEX_TEMEL_HAZIR",
+  "published": false,
+  "routes": [
+    {
+      "label": "GAIA Sahnesi →",
+      "url": "https://ertanaraz.com/gaia.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AFFFAIR STUDIO · Dokun. Çevir. Dalgalansın.",
+      "url": "https://ertanaraz.com/bagimsiz-15-alan/02_afair_studio_ana_atolye.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "GOSPOR.COM · GoSpor Saha &amp; Rota. Canlı sahne.",
+      "url": "https://ertanaraz.com/bagimsiz-15-alan/03_gospor-com_bagimsiz.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "PAZAR.LIVE · Canlı Üretici Pazarı. Canlı sahne.",
+      "url": "https://ertanaraz.com/bagimsiz-15-alan/06_pazar-live_bagimsiz.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "METASFER.COM · Metasfer 8D Uzay. Canlı sahne.",
+      "url": "https://ertanaraz.com/bagimsiz-15-alan/07_metasfer-com_bagimsiz.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "PUREAKER.COM · Pureaker 3B Akustik. Canlı sahne.",
+      "url": "https://ertanaraz.com/bagimsiz-15-alan/13_pureaker-com_bagimsiz.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "PRXS.COM · PRXS Otomasyon &amp; Fare. Canlı sahne.",
+      "url": "https://ertanaraz.com/bagimsiz-15-alan/14_prxs-com_bagimsiz.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "GOSPOR.COM · GoSpor Saha &amp; Rota. Canlı sahne.",
+      "url": "https://ertanaraz.com/bagimsiz-15-alan/gospor-com.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "METASFER.COM · Metasfer 8D Uzay. Canlı sahne.",
+      "url": "https://ertanaraz.com/bagimsiz-15-alan/metasfer-com.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "PAZAR.LIVE · Canlı Üretici Pazarı. Canlı sahne.",
+      "url": "https://ertanaraz.com/bagimsiz-15-alan/pazar-live.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "PRXS.COM · PRXS Otomasyon &amp; Fare. Canlı sahne.",
+      "url": "https://ertanaraz.com/bagimsiz-15-alan/prxs-com.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "PUREAKER.COM · Pureaker 3B Akustik. Canlı sahne.",
+      "url": "https://ertanaraz.com/bagimsiz-15-alan/pureaker-com.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AFAIR x DILA · 3D Spatial Reality & VR Vitrin",
+      "url": "https://ertanaraz.com/evren3d.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "PRXS Kriasyon Atölyesi · Petek 8'li Egemen Simülasyon Koleksiyonu (0",
+      "url": "https://ertanaraz.com/kriasyon_atolyesi.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "ERTAN ARAZ · 15 Vercel Alan Adı Canlı Komuta & Taşınabilirlik Radarı",
+      "url": "https://ertanaraz.com/prizma-atolye/",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "PRXS · 4-İstasyon Yan Yana Kör Sınav Sahnesi (ertanaraz.com)",
+      "url": "https://ertanaraz.com/yan_yana_sinav.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AFAIR STUDIO · 360° İpek, Rüzgâr & 8D Sürreal Atölye",
+      "url": "https://ertanaraz.com/eserler/h_013c4509_codex_afair-studio-360-ipek-ru.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Selinahbap × AFAIR Sahnesi",
+      "url": "https://ertanaraz.com/eserler/h_014152a2_codex_selinahbap-afair-sahnesi.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "Selinahbap × AFAIR Sahnesi",
+      "url": "https://ertanaraz.com/eserler/h_0b3d68f6_claude_selinahbap-afair-sahnesi.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "selinahbap × afair.live · Sahne",
+      "url": "https://ertanaraz.com/eserler/h_1a933e6a_codex_selinahbap-afair-live-sa.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "SELINAHBAP × AFAIR LIVE — 1.903 GPT Birleşik Sahne & 50.000 Kapı Eko",
+      "url": "https://ertanaraz.com/eserler/h_3532cbe6_codex_selinahbap-afair-live-1.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "AFAIR — Dört deneyim, bir tasarım",
+      "url": "https://ertanaraz.com/eserler/h_7481ff8c_codex_afair-dort-deneyim-bir-ta.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "SELINAHBAP × AFAIR LIVE — 1.903 GPT Birleşik Sahne & 50.000 Kapı Eko",
+      "url": "https://ertanaraz.com/eserler/h_8c897d2a_codex_selinahbap-afair-live-1.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    },
+    {
+      "label": "SELINAHBAP × AFAIR LIVE — 1.903 GPT Birleşik Sahne & 50.000 Kapı Eko",
+      "url": "https://ertanaraz.com/eserler/h_8f60e5e9_ortak-ekip_selinahbap-afair-live-1.html",
+      "category": "Deney",
+      "evidence": "homepage_anchor"
+    }
+  ],
+  "source_status": 200,
+  "source_measured_at": "2026-12-01T09:18:04+03:00",
+  "source_url": "https://ertanaraz.com/",
+  "source_sha256": "4172c7f4f75416f6ea0611bcc00a3a3a8329b83384b9162a6c965c91a46a03d0",
+  "source_error": null,
+  "existing_locations": [
+    {
+      "root": "YaNKI",
+      "group": "Gaia",
+      "path": "C:\\YaNKI\\Gaia\\ertanaraz.com",
+      "kind": "Çalışma klasörü",
+      "hints": [
+        "vercel.json",
+        "package.json",
+        "index.html",
+        "web/index.html",
+        "canli-site/index.html"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "index.html": "5b1d1175bcb50eebbfb3512b2bc3702149bd81bb0d875b2c6a676f7e0322e6cd",
+    "temel.css": "7d8472dfda4ab3c73f7c076c01c137a38f020f250952d3286b0fdbfbd499c175",
+    "temel.js": "ae3ce71eb91b8849d1b8e751ec35855f71340341b360f0e464c9325aea40721b"
+  },
+  "slots": {
+    "identity": "codex",
+    "hero": "codex",
+    "discovery": "codex",
+    "collection": "codex",
+    "ui_ux_and_simulations": "claude",
+    "routing_and_live_release": "gemini",
+    "scientific_review": "science"
+  },
+  "integration": "STAGED_NOT_APPLIED",
+  "protected": true
+}
